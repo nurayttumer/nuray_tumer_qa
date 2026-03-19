@@ -1,0 +1,1 @@
+# nuray_tumer_qa
